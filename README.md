@@ -17,8 +17,8 @@ DevOps engineer.
 
 #### 🔭 Latest releases I've contributed to
 
+- [nochlezhka/mks-bot](https://github.com/nochlezhka/mks-bot) ([v0.41.0](https://github.com/nochlezhka/mks-bot/releases/tag/v0.41.0), 1 day ago) - Bot for https://github.com/nochlezhka/mks
 - [nochlezhka/terraform-modules](https://github.com/nochlezhka/terraform-modules) ([v0.48.0](https://github.com/nochlezhka/terraform-modules/releases/tag/v0.48.0), 1 week ago) - 
-- [nochlezhka/mks-bot](https://github.com/nochlezhka/mks-bot) ([v0.40.0](https://github.com/nochlezhka/mks-bot/releases/tag/v0.40.0), 3 weeks ago) - Bot for https://github.com/nochlezhka/mks
 - [nochlezhka/mks](https://github.com/nochlezhka/mks) ([v2.26.0](https://github.com/nochlezhka/mks/releases/tag/v2.26.0), 3 weeks ago) - «МКС» (многофункциональный кабинет соцработника) — CRM-система для организации сопровождения клиентов и учета оказанных услуг, а также для сбора статистики. Проект благотворительной организации «Ночлежка». https://homeless.ru/
 - [tofuutils/tenv](https://github.com/tofuutils/tenv) ([v4.16.9](https://github.com/tofuutils/tenv/releases/tag/v4.16.9), 1 month ago) - OpenTofu / Terraform / Terragrunt / Terramate and Atmos version manager
 - [Nmishin/leaseweb-cli](https://github.com/Nmishin/leaseweb-cli) ([v1.3.1](https://github.com/Nmishin/leaseweb-cli/releases/tag/v1.3.1), 1 month ago) - The command line interface for Leaseweb API
