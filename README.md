@@ -9,16 +9,16 @@ DevOps engineer.
 #### 👷 Currently working on
 
 
-- [nochlezhka/mks](https://github.com/nochlezhka/mks) - «МКС» (многофункциональный кабинет соцработника) — CRM-система для организации сопровождения клиентов и учета оказанных услуг, а также для сбора статистики. Проект благотворительной организации «Ночлежка». https://homeless.ru/ (1 day ago)
-- [Nmishin/hardware-key-radar](https://github.com/Nmishin/hardware-key-radar) - See at a glance whether a site supports hardware security keys such as YubiKey. (5 days ago)
+- [Nmishin/mkkey](https://github.com/Nmishin/mkkey) - Create resident ed25519-sk SSH keys on a YubiKey with a custom username and display name instead of &#34;openssh&#34;. (1 day ago)
+- [nochlezhka/mks](https://github.com/nochlezhka/mks) - «МКС» (многофункциональный кабинет соцработника) — CRM-система для организации сопровождения клиентов и учета оказанных услуг, а также для сбора статистики. Проект благотворительной организации «Ночлежка». https://homeless.ru/ (2 days ago)
+- [Nmishin/hardware-key-radar](https://github.com/Nmishin/hardware-key-radar) - See at a glance whether a site supports hardware security keys such as YubiKey. (6 days ago)
 - [nochlezhka/terraform-modules](https://github.com/nochlezhka/terraform-modules) -  (2 weeks ago)
 - [nochlezhka/mks-bot](https://github.com/nochlezhka/mks-bot) - Bot for https://github.com/nochlezhka/mks (1 month ago)
-- [Nmishin/leaseweb_exporter](https://github.com/Nmishin/leaseweb_exporter) - Simple Leaseweb exporter for Prometheus (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [nochlezhka/mks](https://github.com/nochlezhka/mks) ([v2.35.0](https://github.com/nochlezhka/mks/releases/tag/v2.35.0), 2 days ago) - «МКС» (многофункциональный кабинет соцработника) — CRM-система для организации сопровождения клиентов и учета оказанных услуг, а также для сбора статистики. Проект благотворительной организации «Ночлежка». https://homeless.ru/
-- [Nmishin/hardware-key-radar](https://github.com/Nmishin/hardware-key-radar) ([v0.1.0](https://github.com/Nmishin/hardware-key-radar/releases/tag/v0.1.0), 5 days ago) - See at a glance whether a site supports hardware security keys such as YubiKey.
+- [nochlezhka/mks](https://github.com/nochlezhka/mks) ([v2.35.0](https://github.com/nochlezhka/mks/releases/tag/v2.35.0), 3 days ago) - «МКС» (многофункциональный кабинет соцработника) — CRM-система для организации сопровождения клиентов и учета оказанных услуг, а также для сбора статистики. Проект благотворительной организации «Ночлежка». https://homeless.ru/
+- [Nmishin/hardware-key-radar](https://github.com/Nmishin/hardware-key-radar) ([v0.1.0](https://github.com/Nmishin/hardware-key-radar/releases/tag/v0.1.0), 6 days ago) - See at a glance whether a site supports hardware security keys such as YubiKey.
 - [nochlezhka/mks-bot](https://github.com/nochlezhka/mks-bot) ([v0.41.0](https://github.com/nochlezhka/mks-bot/releases/tag/v0.41.0), 1 week ago) - Bot for https://github.com/nochlezhka/mks
 - [nochlezhka/terraform-modules](https://github.com/nochlezhka/terraform-modules) ([v0.48.0](https://github.com/nochlezhka/terraform-modules/releases/tag/v0.48.0), 2 weeks ago) - 
 - [tofuutils/tenv](https://github.com/tofuutils/tenv) ([v4.16.9](https://github.com/tofuutils/tenv/releases/tag/v4.16.9), 1 month ago) - OpenTofu / Terraform / Terragrunt / Terramate and Atmos version manager
